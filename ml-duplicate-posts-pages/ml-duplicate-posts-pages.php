@@ -3,7 +3,10 @@
  * Plugin Name: ML Duplicate Posts & Pages
  * Plugin URI: https://mlopesdesign.com.br/
  * Description: Duplica posts, páginas e tipos de conteúdo personalizados com controle do que copiar, ações em massa, logs e painel administrativo no padrão ML.
- * Version: 1.7.0
+ * Version: 1.7.1
+ * Update URI: https://github.com/mlopesdesign/ml-duplicate-posts-pages-releases
+ * Requires at least: 5.8
+ * Requires PHP: 8.1
  * Author: MLopesDesign
  * Author URI: https://mlopesdesign.com.br/
  * Text Domain: ml-duplicate-posts-pages
@@ -14,7 +17,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('MLDPP_VERSION', '1.7.0');
+define('MLDPP_VERSION', '1.7.1');
 define('MLDPP_FILE', __FILE__);
 define('MLDPP_DIR', plugin_dir_path(__FILE__));
 define('MLDPP_URL', plugin_dir_url(__FILE__));
@@ -25,6 +28,8 @@ define('MLDPP_GITHUB_OWNER', 'mlopesdesign');
 define('MLDPP_GITHUB_REPO', 'ml-duplicate-posts-pages-releases');
 define('MLDPP_GITHUB_REPO_URL', 'https://github.com/mlopesdesign/ml-duplicate-posts-pages-releases');
 
+// Motor único de atualização (modelo comum dos plugins ML).
+require_once __DIR__ . '/includes/ml-comum/carregar.php';
 require_once MLDPP_DIR . 'includes/class-ml-duplicate-posts-pages.php';
 require_once MLDPP_DIR . 'includes/class-mldpp-github-updater.php';
 
@@ -48,5 +53,11 @@ function mldpp_free_cleanup() {
 }
 add_action('init', 'mldpp_free_cleanup');
 \MLDPP\GitHub_Updater::init();
+if (is_admin() || wp_doing_cron() || (defined('WP_CLI') && WP_CLI)) {
+    new ML_Comum_Atualizador(__FILE__, array(
+        'testado'   => '7.0',
+        'descricao' => 'Duplica posts, páginas e tipos de conteúdo personalizados preservando o título original e versionando o slug da cópia.',
+    ));
+}
 
 register_activation_hook(__FILE__, array('\MLDPP\Plugin', 'activate'));

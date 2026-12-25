@@ -2,9 +2,9 @@
 Contributors: mlopesdesign
 Tags: duplicate, duplicate post, duplicate page, cpt
 Requires at least: 5.8
-Tested up to: 6.8
-Requires PHP: 7.4
-Stable tag: 1.7.0
+Tested up to: 7.0
+Requires PHP: 8.1
+Stable tag: 1.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -37,6 +37,11 @@ ML Duplicate Posts & Pages permite duplicar conteúdos do WordPress com mais con
 
 == Changelog ==
 
+= 1.7.1 =
+* Paleta e logo oficiais ML Lopes Design no painel, ícones novos.
+* Um só motor de atualização, com caminho reserva quando o GitHub recusa a consulta.
+* Textos com acentos corrigidos; cabeçalho completo (exige PHP 8.1).
+* Aviso de erro não vem mais do endereço da página.
 = 1.7.0 =
 * Plugin agora é gratuito: sem licença, sem teste grátis e sem nenhuma conferência no site tools.mlopesdesign.com.br.
 * Tudo liberado: duplicar (ação rápida, ação em massa, lote, editor e barra do topo) e salvar as configurações funcionam sem chave.

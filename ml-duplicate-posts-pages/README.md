@@ -12,20 +12,6 @@ do painel e a renovacao diaria agendada pela 1.6.0 e desagendada sozinha.
 
 Veja a release: https://github.com/mlopesdesign/ml-duplicate-posts-pages-releases/releases/tag/v1.7.0
 
-## Mapa tecnico
-
-O arquivo [GRAPHIFY.md](../GRAPHIFY.md) na raiz do repositorio contem o mapa tecnico
-completo e gerado automaticamente: estrutura de arquivos, grafo de carregamento, todos
-os hooks, fluxo de duplicacao, regras de slug, dados persistidos, superficie de
-seguranca, ciclo do updater e pipeline de release.
-
-Regere apos qualquer alteracao no plugin:
-
-```bash
-node tools/graphify.js          # regera o GRAPHIFY.md
-node tools/graphify.js --check  # falha se estiver desatualizado (rodado no CI)
-```
-
 ## Recursos (v1.4.x)
 
 - Duplicacao de posts, paginas e custom post types

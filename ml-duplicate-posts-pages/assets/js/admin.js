@@ -14,7 +14,7 @@ jQuery(function($){
     var previewAction = mldppState.previewAction || 'mldpp_preview_slug';
     var i18n = mldppState.i18n || {};
     var previewTitle = i18n.previewTitle || 'Slug previsto:';
-    var previewError = i18n.previewError || 'Nao foi possivel calcular o slug.';
+    var previewError = i18n.previewError || 'Não foi possível calcular o slug.';
 
     function renderPreview($target, slug) {
         $target.text(slug ? (previewTitle + ' ' + slug) : previewError);

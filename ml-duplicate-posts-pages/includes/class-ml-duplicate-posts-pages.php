@@ -90,14 +90,14 @@ class Plugin {
         $screen->add_help_tab(array(
             'id'      => 'mldpp-how-to-use',
             'title'   => __('Como usar', 'ml-duplicate-posts-pages'),
-            'content' => '<p>' . esc_html__('Use a acao rapida "Duplicar" na listagem de posts/paginas, a acao em massa nativa do WordPress, ou o botao "Duplicar este conteudo" no editor classico para criar uma copia.', 'ml-duplicate-posts-pages') . '</p>'
-                . '<p>' . esc_html__('Em "ML Duplicate" voce tambem encontra a duplicacao em lote com filtros por tipo, status e busca no conteudo.', 'ml-duplicate-posts-pages') . '</p>',
+            'content' => '<p>' . esc_html__('Use a ação rápida "Duplicar" na listagem de posts/páginas, a ação em massa nativa do WordPress, ou o botão "Duplicar este conteúdo" no editor classico para criar uma cópia.', 'ml-duplicate-posts-pages') . '</p>'
+                . '<p>' . esc_html__('Em "ML Duplicate" você também encontra a duplicação em lote com filtros por tipo, status e busca no conteúdo.', 'ml-duplicate-posts-pages') . '</p>',
         ));
 
         $screen->add_help_tab(array(
             'id'      => 'mldpp-slug-rules',
             'title'   => __('Regras de slug', 'ml-duplicate-posts-pages'),
-            'content' => '<p>' . esc_html__('O titulo original e preservado. A base do versionamento e SEMPRE o slug atual do conteudo que voce escolheu duplicar:', 'ml-duplicate-posts-pages') . '</p>'
+            'content' => '<p>' . esc_html__('O título original é preservado. A base do versionamento é SEMPRE o slug atual do conteúdo que você escolheu duplicar:', 'ml-duplicate-posts-pages') . '</p>'
                 . '<ul>'
                 . '<li><code>samba-2-guimaraes-215</code> &rarr; <code>samba-2-guimaraes-216</code></li>'
                 . '<li><code>pagina-15-historia</code> &rarr; <code>pagina-16-historia</code></li>'
@@ -105,22 +105,22 @@ class Plugin {
                 . '<li><code>post-007</code> &rarr; <code>post-008</code> (preserva zero a esquerda)</li>'
                 . '<li><code>minha-pagina</code> &rarr; <code>minha-pagina-2</code></li>'
                 . '</ul>'
-                . '<p>' . esc_html__('Duplicar a copia continua a sequencia: pagina-205 gera pagina-206, e duplicar a pagina-206 gera pagina-207. Se voce renomear o slug manualmente, a proxima copia parte do nome novo.', 'ml-duplicate-posts-pages') . '</p>'
-                . '<p>' . esc_html__('Voce pode usar os campos slug_prefix e slug_suffix para prefixar/sufixar o slug versionado.', 'ml-duplicate-posts-pages') . '</p>'
+                . '<p>' . esc_html__('Duplicar a cópia continua a sequência: pagina-205 gera pagina-206, e duplicar a pagina-206 gera pagina-207. Se você renomear o slug manualmente, a proxima cópia parte do nome novo.', 'ml-duplicate-posts-pages') . '</p>'
+                . '<p>' . esc_html__('Você pode usar os campos slug_prefix e slug_suffix para prefixar/sufixar o slug versionado.', 'ml-duplicate-posts-pages') . '</p>'
                 . '<p>' . esc_html__('O modo append_suffix usa sempre o sufixo -2, -3... ignorando a deteccao do ultimo numero.', 'ml-duplicate-posts-pages') . '</p>',
         ));
 
         $screen->add_help_tab(array(
             'id'      => 'mldpp-compat',
             'title'   => __('Compatibilidade', 'ml-duplicate-posts-pages'),
-            'content' => '<p>' . esc_html__('WordPress 5.8 ou superior (testado ate 6.8). PHP 7.4 ou superior.', 'ml-duplicate-posts-pages') . '</p>'
-                . '<p>' . esc_html__('Atualizacao automatica via GitHub Releases. Configuracoes sao preservadas em todas as atualizacoes.', 'ml-duplicate-posts-pages') . '</p>'
+            'content' => '<p>' . esc_html__('WordPress 5.8 ou superior (testado até 7.0). PHP 8.1 ou superior.', 'ml-duplicate-posts-pages') . '</p>'
+                . '<p>' . esc_html__('Atualização automática via GitHub Releases. Configurações são preservadas em todas as atualizações.', 'ml-duplicate-posts-pages') . '</p>'
                 . '<p>' . esc_html__('Suporte a qualquer custom post type com interface administrativa. Page templates, meta keys (exceto chaves internas do WP) e taxonomias sao copiados.', 'ml-duplicate-posts-pages') . '</p>',
         ));
 
         $screen->set_help_sidebar('<p><strong>' . esc_html__('ML Duplicate Posts & Pages', 'ml-duplicate-posts-pages') . '</strong></p>'
-            . '<p>' . esc_html__('Documentacao e suporte no GitHub do projeto.', 'ml-duplicate-posts-pages') . '</p>'
-            . '<p><a href="' . esc_url(MLDPP_GITHUB_REPO_URL) . '" target="_blank" rel="noopener noreferrer">' . esc_html__('Abrir repositorio', 'ml-duplicate-posts-pages') . '</a></p>'
+            . '<p>' . esc_html__('Documentação e suporte no GitHub do projeto.', 'ml-duplicate-posts-pages') . '</p>'
+            . '<p><a href="' . esc_url(MLDPP_GITHUB_REPO_URL) . '" target="_blank" rel="noopener noreferrer">' . esc_html__('Abrir repositório', 'ml-duplicate-posts-pages') . '</a></p>'
             . '<p><a href="' . esc_url(MLDPP_GITHUB_REPO_URL . '/releases') . '" target="_blank" rel="noopener noreferrer">' . esc_html__('Ver changelog', 'ml-duplicate-posts-pages') . '</a></p>');
     }
 
@@ -169,7 +169,7 @@ class Plugin {
             'ajaxUrl'      => admin_url('admin-ajax.php'),
             'i18n'         => array(
                 'previewTitle' => __('Slug previsto:', 'ml-duplicate-posts-pages'),
-                'previewError' => __('Nao foi possivel calcular o slug.', 'ml-duplicate-posts-pages'),
+                'previewError' => __('Não foi possível calcular o slug.', 'ml-duplicate-posts-pages'),
             ),
         ));
     }
@@ -177,7 +177,7 @@ class Plugin {
     /**
      * Painel no editor de blocos.
      *
-     * O botao do editor classico usa `post_submitbox_misc_actions`, hook que nao
+     * O botão do editor classico usa `post_submitbox_misc_actions`, hook que nao
      * dispara no Gutenberg. Sem este metodo o plugin fica invisivel dentro do
      * editor em qualquer site moderno.
      */
@@ -447,7 +447,7 @@ class Plugin {
             'title' => '<span class="ab-icon dashicons-update" aria-hidden="true"></span><span class="ab-label">' . esc_html__('ML Duplicate', 'ml-duplicate-posts-pages') . '</span>',
             'href'  => $force_url,
             'meta'  => array(
-                'title' => esc_attr__('ML Duplicate - forcar verificacao de atualizacao', 'ml-duplicate-posts-pages'),
+                'title' => esc_attr__('ML Duplicate - forçar verificação de atualização', 'ml-duplicate-posts-pages'),
                 'class' => 'mldpp-admin-bar-updater',
             ),
         ));
@@ -455,14 +455,14 @@ class Plugin {
         $wp_admin_bar->add_node(array(
             'id'     => 'mldpp-updater-check',
             'parent' => 'mldpp-updater',
-            'title'  => esc_html__('Verificar atualizacao agora', 'ml-duplicate-posts-pages'),
+            'title'  => esc_html__('Verificar atualização agora', 'ml-duplicate-posts-pages'),
             'href'   => $force_url,
         ));
 
         $wp_admin_bar->add_node(array(
             'id'     => 'mldpp-updater-debug',
             'parent' => 'mldpp-updater',
-            'title'  => esc_html__('Diagnostico do updater', 'ml-duplicate-posts-pages'),
+            'title'  => esc_html__('Diagnóstico do updater', 'ml-duplicate-posts-pages'),
             'href'   => $debug_url,
         ));
     }
@@ -473,12 +473,12 @@ class Plugin {
         }
 
         if (!current_user_can('update_plugins')) {
-            wp_die(esc_html__('Voce nao tem permissao para verificar atualizacoes.', 'ml-duplicate-posts-pages'));
+            wp_die(esc_html__('Você não tem permissão para verificar atualizações.', 'ml-duplicate-posts-pages'));
         }
 
         check_admin_referer('mldpp_force_check');
 
-        delete_transient('mldpp_github_release');
+        GitHub_Updater::clear_cache();
         delete_site_transient('update_plugins');
 
         if (function_exists('wp_update_plugins')) {
@@ -505,7 +505,7 @@ class Plugin {
     /**
      * Resolve o conteudo em contexto tanto no front (is_singular) quanto no wp-admin
      * (post.php / post-new.php). Ate a 1.2.2 o guard exigia is_singular() DENTRO do
-     * wp-admin, condicao sempre falsa, o que deixava o botao permanentemente invisivel.
+     * wp-admin, condicao sempre falsa, o que deixava o botão permanentemente invisivel.
      */
     private function get_contextual_post() {
         if (is_admin()) {
@@ -583,11 +583,11 @@ class Plugin {
 
     public function ajax_preview_slug() {
         if (!is_admin()) {
-            wp_send_json_error(array('message' => __('Contexto invalido.', 'ml-duplicate-posts-pages')), 400);
+            wp_send_json_error(array('message' => __('Contexto inválido.', 'ml-duplicate-posts-pages')), 400);
         }
 
         if (!$this->current_user_can_duplicate()) {
-            wp_send_json_error(array('message' => __('Sem permissao.', 'ml-duplicate-posts-pages')), 403);
+            wp_send_json_error(array('message' => __('Sem permissão.', 'ml-duplicate-posts-pages')), 403);
         }
 
         check_ajax_referer('mldpp_preview_slug', 'nonce');
@@ -596,11 +596,11 @@ class Plugin {
         $post    = $post_id ? get_post($post_id) : null;
 
         if (!$post || empty($post->ID)) {
-            wp_send_json_error(array('message' => __('Conteudo nao encontrado.', 'ml-duplicate-posts-pages')), 404);
+            wp_send_json_error(array('message' => __('Conteúdo não encontrado.', 'ml-duplicate-posts-pages')), 404);
         }
 
         if (!$this->is_post_type_enabled($post->post_type)) {
-            wp_send_json_error(array('message' => __('Tipo de conteudo nao habilitado.', 'ml-duplicate-posts-pages')), 400);
+            wp_send_json_error(array('message' => __('Tipo de conteúdo não habilitado.', 'ml-duplicate-posts-pages')), 400);
         }
 
         $slug = $this->generate_versioned_slug($post);
@@ -631,7 +631,7 @@ class Plugin {
 
         if (is_wp_error($new_id)) {
             $redirect = admin_url('edit.php?post_type=' . get_post_type($post_id));
-            $redirect = add_query_arg('mldpp_error_msg', rawurlencode($new_id->get_error_message()), $redirect);
+            set_transient('mldpp_erro_' . get_current_user_id(), $new_id->get_error_message(), MINUTE_IN_SECONDS);
             wp_safe_redirect($redirect);
             exit;
         }
@@ -707,8 +707,13 @@ class Plugin {
             echo '<div class="notice notice-success is-dismissible"><p>' . esc_html(sprintf(_n('%d cópia criada com sucesso.', '%d cópias criadas com sucesso.', $count, 'ml-duplicate-posts-pages'), $count)) . '</p></div>';
         }
 
-        if (!empty($_GET['mldpp_error_msg'])) {
-            echo '<div class="notice notice-error is-dismissible"><p>' . esc_html(rawurldecode(wp_unslash($_GET['mldpp_error_msg']))) . '</p></div>';
+        $erro = get_transient('mldpp_erro_' . get_current_user_id());
+        if ($erro) {
+            delete_transient('mldpp_erro_' . get_current_user_id());
+            echo '<div class="notice notice-error is-dismissible"><p>' . esc_html($erro) . '</p></div>';
+        }
+        if (!empty($_GET['mldpp_error'])) {
+            echo '<div class="notice notice-error is-dismissible"><p>' . esc_html__('Sem permissão para duplicar.', 'ml-duplicate-posts-pages') . '</p></div>';
         }
 
         if (!empty($_GET['mldpp_force_checked'])) {
@@ -724,14 +729,14 @@ class Plugin {
                 }
                 $message = sprintf(
                     /* translators: 1: current version, 2: new version */
-                    esc_html__('Atualizacao disponivel para ML Duplicate: %1$s -> %2$s. Acesse a pagina de atualizacoes para instalar.', 'ml-duplicate-posts-pages'),
+                    esc_html__('Atualização disponível para ML Duplicate: %1$s -> %2$s. Acesse a página de atualizações para instalar.', 'ml-duplicate-posts-pages'),
                     $version,
                     $new_version ?: '?'
                 );
             } else {
                 $message = sprintf(
                     /* translators: %s: current version */
-                    esc_html__('Rechecagem concluida. ML Duplicate %s ja esta na versao mais recente.', 'ml-duplicate-posts-pages'),
+                    esc_html__('Nova checagem concluída. ML Duplicate %s já está na versão mais recente.', 'ml-duplicate-posts-pages'),
                     $version
                 );
             }
@@ -1357,15 +1362,19 @@ class Plugin {
         <div class="wrap mldpp-admin-wrap">
             <div class="mldpp-hero">
                 <div class="mldpp-hero__left">
-                    <span class="mldpp-badge">ML Lopes Design</span>
-                    <div class="mldpp-eyebrow"><?php esc_html_e('Painel profissional', 'ml-duplicate-posts-pages'); ?></div>
-                    <h1>ML Duplicate Posts &amp; Pages <span class="mldpp-version">v<?php echo esc_html(MLDPP_VERSION); ?></span></h1>
+                    <div class="mldpp-brand">
+                        <img src="<?php echo esc_url(MLDPP_URL . 'assets/images/logo-ml.svg'); ?>" alt="ML Lopes Design" width="56" height="56">
+                        <div class="mldpp-brand-text">
+                            <h1>ML Duplicate Posts &amp; Pages <span class="mldpp-version">v<?php echo esc_html(MLDPP_VERSION); ?></span></h1>
+                            <span class="mldpp-brand-sub"><?php esc_html_e('ML Lopes Design', 'ml-duplicate-posts-pages'); ?></span>
+                        </div>
+                    </div>
                     <p>Duplicação profissional de conteúdos do WordPress com controle do que copiar, compatibilidade com posts, páginas e CPTs, ação em massa e registro de atividades.</p>
                 </div>
                 <div class="mldpp-hero__right">
                     <a class="button button-secondary mldpp-force-check" href="<?php echo esc_url($force_check_url); ?>">
                         <span class="dashicons dashicons-update" aria-hidden="true"></span>
-                        <?php esc_html_e('Verificar atualizacao', 'ml-duplicate-posts-pages'); ?>
+                        <?php esc_html_e('Verificar atualização', 'ml-duplicate-posts-pages'); ?>
                     </a>
                     <a class="button button-primary" href="<?php echo esc_url(admin_url('edit.php')); ?>"><?php esc_html_e('Abrir listagem de conteúdos', 'ml-duplicate-posts-pages'); ?></a>
                 </div>
@@ -1688,19 +1697,19 @@ class Plugin {
                     $debug_remote_assets    = is_array($debug_api_decoded) && !empty($debug_api_decoded['assets']) ? $debug_api_decoded['assets'] : array();
                 }
 
-                $debug_cached_release = get_transient('mldpp_github_release');
+                $debug_cached_release = get_site_transient(GitHub_Updater::cache_keys()['transient']);
                 $debug_wp_transient   = get_site_transient('update_plugins');
                 $debug_wp_response    = is_object($debug_wp_transient) && !empty($debug_wp_transient->response[MLDPP_BASENAME]) ? $debug_wp_transient->response[MLDPP_BASENAME] : null;
                 $debug_wp_checked     = is_object($debug_wp_transient) && !empty($debug_wp_transient->checked) ? $debug_wp_transient->checked : array();
                 $debug_has_basename   = !empty($debug_wp_checked[MLDPP_BASENAME]);
                 ?>
                 <div class="mldpp-card mldpp-debug-card">
-                    <h2><?php esc_html_e('Diagnostico do updater', 'ml-duplicate-posts-pages'); ?></h2>
-                    <p class="description"><?php esc_html_e('Informacoes em tempo real sobre o mecanismo de atualizacao. Use quando o painel do WordPress nao exibir a nova versao.', 'ml-duplicate-posts-pages'); ?></p>
+                    <h2><?php esc_html_e('Diagnóstico do updater', 'ml-duplicate-posts-pages'); ?></h2>
+                    <p class="description"><?php esc_html_e('Informações em tempo real sobre o mecanismo de atualização. Use quando o painel do WordPress não exibir a nova versão.', 'ml-duplicate-posts-pages'); ?></p>
                     <table class="widefat striped" style="margin-top:12px;">
                         <tbody>
                             <tr>
-                                <th style="width:35%;"><?php esc_html_e('Versao local (MLDPP_VERSION)', 'ml-duplicate-posts-pages'); ?></th>
+                                <th style="width:35%;"><?php esc_html_e('Versão local (MLDPP_VERSION)', 'ml-duplicate-posts-pages'); ?></th>
                                 <td><code><?php echo esc_html(MLDPP_VERSION); ?></code></td>
                             </tr>
                             <tr>
@@ -1708,18 +1717,18 @@ class Plugin {
                                 <td><code><?php echo esc_html(MLDPP_BASENAME); ?></code></td>
                             </tr>
                             <tr>
-                                <th><?php esc_html_e('Versao remota (GitHub latest)', 'ml-duplicate-posts-pages'); ?></th>
+                                <th><?php esc_html_e('Versão remota (GitHub latest)', 'ml-duplicate-posts-pages'); ?></th>
                                 <td><code><?php echo esc_html($debug_remote_version); ?></code> <small>(publicada em <?php echo esc_html($debug_remote_published); ?>)</small></td>
                             </tr>
                             <tr>
-                                <th><?php esc_html_e('Comparacao version_compare', 'ml-duplicate-posts-pages'); ?></th>
+                                <th><?php esc_html_e('Comparação version_compare', 'ml-duplicate-posts-pages'); ?></th>
                                 <td>
                                     <?php
                                     if ($debug_remote_version !== '-' && MLDPP_VERSION !== '-') {
                                         $cmp = version_compare($debug_remote_version, MLDPP_VERSION, '<=');
                                         echo $cmp
-                                            ? '<span style="color:#1e8cbe;">igual ou inferior - nenhum update sera exibido</span>'
-                                            : '<span style="color:#1a7a3c;font-weight:600;">update disponivel</span>';
+                                            ? '<span style="color:#B0B0B0;">igual ou inferior - nenhum update sera exibido</span>'
+                                            : '<span style="color:#E8711A;font-weight:600;">update disponível</span>';
                                     } else {
                                         echo '-';
                                     }
@@ -1731,7 +1740,7 @@ class Plugin {
                                 <td><code><?php echo esc_html($debug_api_status); ?></code></td>
                             </tr>
                             <tr>
-                                <th><?php esc_html_e('Transient do updater (mldpp_github_release)', 'ml-duplicate-posts-pages'); ?></th>
+                                <th><?php esc_html_e('Cache do atualizador', 'ml-duplicate-posts-pages'); ?></th>
                                 <td>
                                     <?php if (is_array($debug_cached_release)) : ?>
                                         <pre style="margin:0;white-space:pre-wrap;word-break:break-all;"><?php echo esc_html(wp_json_encode($debug_cached_release, JSON_PRETTY_PRINT)); ?></pre>
@@ -1747,7 +1756,7 @@ class Plugin {
                                     <?php if ($debug_has_basename) : ?>
                                         <code><?php echo esc_html($debug_wp_checked[MLDPP_BASENAME]); ?></code>
                                     <?php else : ?>
-                                        <em><?php esc_html_e('ausente - WP nao reconhece o plugin no momento da checagem', 'ml-duplicate-posts-pages'); ?></em>
+                                        <em><?php esc_html_e('ausente - WP não reconhece o plugin no momento da checagem', 'ml-duplicate-posts-pages'); ?></em>
                                     <?php endif; ?>
                                     <br>
                                     <strong><?php esc_html_e('response[MLDPP_BASENAME]:', 'ml-duplicate-posts-pages'); ?></strong>
@@ -1784,8 +1793,8 @@ class Plugin {
                         </tbody>
                     </table>
                     <p style="margin-top:14px;">
-                        <a class="button button-secondary" href="<?php echo esc_url($debug_force_url); ?>"><?php esc_html_e('Forcar rechecagem agora', 'ml-duplicate-posts-pages'); ?></a>
-                        <a class="button button-link" href="<?php echo esc_url(remove_query_arg('mldpp_debug')); ?>"><?php esc_html_e('Fechar diagnostico', 'ml-duplicate-posts-pages'); ?></a>
+                        <a class="button button-secondary" href="<?php echo esc_url($debug_force_url); ?>"><?php esc_html_e('Forçar nova checagem agora', 'ml-duplicate-posts-pages'); ?></a>
+                        <a class="button button-link" href="<?php echo esc_url(remove_query_arg('mldpp_debug')); ?>"><?php esc_html_e('Fechar diagnóstico', 'ml-duplicate-posts-pages'); ?></a>
                     </p>
                 </div>
             <?php endif; ?>

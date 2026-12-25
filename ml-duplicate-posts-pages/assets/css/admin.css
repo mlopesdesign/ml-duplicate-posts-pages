@@ -10,19 +10,19 @@
  */
 
 :root {
-    --mldpp-accent: #155e6f;
-    --mldpp-accent-soft: #d9eef2;
-    --mldpp-border: #c9d8dc;
-    --mldpp-text: #0f2b33;
-    --mldpp-muted: #55727a;
-    --mldpp-surface: #fff;
-    --mldpp-surface-soft: #f6fafb;
+    --mldpp-accent: #E8711A;
+    --mldpp-accent-soft: #3A3A3A;
+    --mldpp-border: #3A3A3A;
+    --mldpp-text: #FFFFFF;
+    --mldpp-muted: #B0B0B0;
+    --mldpp-surface: #2D2D2D;
+    --mldpp-surface-soft: #1F1F1F;
     --mldpp-radius-shell: 20px;
     --mldpp-radius-card: 16px;
     --mldpp-radius-control: 14px;
     --mldpp-radius-pill: 999px;
-    --mldpp-shadow-shell: 0 8px 24px rgba(15, 102, 116, .06);
-    --mldpp-shadow-card: 0 8px 24px rgba(15, 102, 116, .04);
+    --mldpp-shadow-shell: none;
+    --mldpp-shadow-card: none;
 }
 
 .mldpp-admin-wrap {
@@ -402,4 +402,51 @@
     .mldpp-hero__right {
         justify-content: flex-start;
     }
+}
+
+/* -------------------------------------------- Paleta oficial (1.7.1) */
+
+body.toplevel_page_mldpp-dashboard,
+body.toplevel_page_mldpp-dashboard #wpwrap { background: #1F1F1F; }
+body.toplevel_page_mldpp-dashboard #wpfooter,
+body.toplevel_page_mldpp-dashboard #wpfooter a { color: #B0B0B0; }
+
+.mldpp-brand { display: flex; align-items: center; gap: 18px; }
+.mldpp-brand img { display: block; width: 56px; height: 56px; object-fit: contain; flex: 0 0 56px; }
+.mldpp-brand-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.mldpp-admin-wrap .mldpp-brand h1 { padding: 0; font-family: Inter, -apple-system, "Segoe UI", sans-serif; font-size: 22px; line-height: 24px; font-weight: 800; }
+.mldpp-brand-sub { font-family: "JetBrains Mono", Consolas, monospace; font-size: 12px; line-height: 15px; color: #B0B0B0; }
+
+.mldpp-admin-wrap .mldpp-tab.is-active { color: #1F1F1F; }
+.mldpp-admin-wrap a:not(.button):not(.mldpp-tab) { color: #E8711A; }
+.mldpp-admin-wrap p, .mldpp-admin-wrap li, .mldpp-admin-wrap label, .mldpp-admin-wrap td, .mldpp-admin-wrap th { color: #F2F2F2; }
+.mldpp-admin-wrap .description, .mldpp-admin-wrap .mldpp-note, .mldpp-admin-wrap .mldpp-kpi span { color: #B0B0B0; }
+.mldpp-admin-wrap input[type="text"], .mldpp-admin-wrap input[type="number"], .mldpp-admin-wrap select {
+    background-color: #1F1F1F; border-color: #3A3A3A; color: #FFFFFF;
+}
+.mldpp-admin-wrap input[type="checkbox"] { background: #1F1F1F; border-color: #B0B0B0; }
+.mldpp-admin-wrap input[type="checkbox"]:checked { background: #E8711A; border-color: #E8711A; }
+.mldpp-admin-wrap input[type="checkbox"]:checked::before { filter: brightness(0); }
+.mldpp-admin-wrap input:focus, .mldpp-admin-wrap select:focus { border-color: #E8711A; box-shadow: 0 0 0 1px #E8711A; }
+.mldpp-admin-wrap .widefat { background: #2D2D2D; border-color: #3A3A3A; }
+.mldpp-admin-wrap .widefat thead th { border-bottom-color: #3A3A3A; color: #FFFFFF; }
+.mldpp-admin-wrap .widefat.striped > tbody > :nth-child(odd) { background: #1F1F1F; }
+
+.mldpp-admin-wrap .button-primary, .button.button-primary.button-hero, .mldpp-editor-button { color: #1F1F1F; }
+.mldpp-admin-wrap .button-primary:hover, .mldpp-admin-wrap .button-primary:focus,
+.button.button-primary.button-hero:hover, .button.button-primary.button-hero:focus,
+.mldpp-editor-button:hover, .mldpp-editor-button:focus { background: #2D2D2D; border-color: #E8711A; color: #FFFFFF; }
+
+/* Fora do painel (editor e listagens do WordPress, fundo claro). */
+.mldpp-preview-slug, .mldpp-editor-panel__hint { color: #3A3A3A; }
+.mldpp-editor-panel__hint code, .mldpp-submitbox-wrap .mldpp-preview-slug--ready { background: #F2F2F2; border-color: #B0B0B0; color: #1F1F1F; }
+.mldpp-editor-panel__label { color: #1F1F1F; }
+
+body.toplevel_page_mldpp-dashboard .notice { background: #2D2D2D; border-color: #E8711A; color: #FFFFFF; }
+
+@media (max-width: 600px) {
+    .mldpp-brand { flex-wrap: wrap; }
+    .mldpp-admin-wrap .mldpp-brand h1 { font-size: 18px; line-height: 22px; }
+    .mldpp-admin-wrap .form-table th, .mldpp-admin-wrap .form-table td { display: block; width: auto; }
+    .mldpp-admin-wrap input.regular-text { width: 100%; }
 }

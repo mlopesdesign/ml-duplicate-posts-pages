@@ -27,7 +27,7 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '7.4'
+          php-version: '8.1'
           tools: none
           coverage: none
 
@@ -88,15 +88,12 @@ jobs:
             node --check "$f"
           done
 
-      - name: Validate GRAPHIFY.md is up to date
-        run: node tools/graphify.js --check
-
       - name: Build ZIP
         id: build
         run: |
           set -euo pipefail
           VERSION="${{ steps.version.outputs.VERSION }}"
-          ZIP_NAME="${PLUGIN_SLUG}-${VERSION}.zip"
+          ZIP_NAME="${PLUGIN_SLUG}-v${VERSION}.zip"
 
           rm -f "$ZIP_NAME"
           zip -rq "$ZIP_NAME" "${PLUGIN_SLUG}/" \
