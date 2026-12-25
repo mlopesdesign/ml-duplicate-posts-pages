@@ -3,7 +3,7 @@
  * Plugin Name: ML Duplicate Posts & Pages
  * Plugin URI: https://mlopesdesign.com.br/
  * Description: Duplica posts, páginas e tipos de conteúdo personalizados com controle do que copiar, ações em massa, logs e painel administrativo no padrão ML.
- * Version: 1.7.1
+ * Version: 1.7.2
  * Update URI: https://github.com/mlopesdesign/ml-duplicate-posts-pages-releases
  * Requires at least: 5.8
  * Requires PHP: 8.1
@@ -17,7 +17,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('MLDPP_VERSION', '1.7.1');
+define('MLDPP_VERSION', '1.7.2');
 define('MLDPP_FILE', __FILE__);
 define('MLDPP_DIR', plugin_dir_path(__FILE__));
 define('MLDPP_URL', plugin_dir_url(__FILE__));

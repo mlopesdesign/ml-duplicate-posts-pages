@@ -424,6 +424,13 @@ body.toplevel_page_mldpp-dashboard #wpfooter a { color: #B0B0B0; }
 .mldpp-admin-wrap input[type="text"], .mldpp-admin-wrap input[type="number"], .mldpp-admin-wrap select {
     background-color: #1F1F1F; border-color: #3A3A3A; color: #FFFFFF;
 }
+/* Listas: o forms.css do WordPress (hover/foco) deixava o texto escuro no fundo escuro (1.7.2). */
+.wp-core-ui .mldpp-admin-wrap select, .wp-core-ui .mldpp-admin-wrap select:hover,
+.wp-core-ui .mldpp-admin-wrap select:focus, .wp-core-ui .mldpp-admin-wrap select:active,
+.wp-core-ui .mldpp-admin-wrap select:disabled,
+.wp-core-ui .mldpp-admin-wrap select option { background-color: #2D2D2D; color: #FFFFFF; }
+.wp-core-ui .mldpp-admin-wrap select option:checked,
+.wp-core-ui .mldpp-admin-wrap select option:hover { background-color: #E8711A; color: #FFFFFF; }
 .mldpp-admin-wrap input[type="checkbox"] { background: #1F1F1F; border-color: #B0B0B0; }
 .mldpp-admin-wrap input[type="checkbox"]:checked { background: #E8711A; border-color: #E8711A; }
 .mldpp-admin-wrap input[type="checkbox"]:checked::before { filter: brightness(0); }
