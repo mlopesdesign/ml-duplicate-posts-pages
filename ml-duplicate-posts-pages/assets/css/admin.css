@@ -445,7 +445,7 @@ body.toplevel_page_mldpp-dashboard #wpfooter a { color: #B0B0B0; }
 body.toplevel_page_mldpp-dashboard .notice { background: #2D2D2D; border-color: #E8711A; color: #FFFFFF; }
 
 @media (max-width: 600px) {
-    .mldpp-brand { flex-wrap: wrap; }
+    .mldpp-brand { flex-wrap: nowrap; }
     .mldpp-admin-wrap .mldpp-brand h1 { font-size: 18px; line-height: 22px; }
     .mldpp-admin-wrap .form-table th, .mldpp-admin-wrap .form-table td { display: block; width: auto; }
     .mldpp-admin-wrap input.regular-text { width: 100%; }

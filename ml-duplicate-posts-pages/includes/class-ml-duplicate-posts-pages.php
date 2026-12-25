@@ -1360,6 +1360,7 @@ class Plugin {
 
         ?>
         <div class="wrap mldpp-admin-wrap">
+            <hr class="wp-header-end">
             <div class="mldpp-hero">
                 <div class="mldpp-hero__left">
                     <div class="mldpp-brand">
