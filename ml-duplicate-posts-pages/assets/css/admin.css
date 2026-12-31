@@ -457,3 +457,16 @@ body.toplevel_page_mldpp-dashboard .notice { background: #2D2D2D; border-color: 
     .mldpp-admin-wrap .form-table th, .mldpp-admin-wrap .form-table td { display: block; width: auto; }
     .mldpp-admin-wrap input.regular-text { width: 100%; }
 }
+
+/* Contraste e legibilidade (paleta ML): texto sempre legivel nas telas do plugin. */
+html :is(body[class*="page_mldpp"]) #wpbody-content select:hover,html :is(body[class*="page_mldpp"]) #wpbody-content select:focus{color:#FFFFFF!important;background-color:#2D2D2D!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content select option{background-color:#2D2D2D!important;color:#FFFFFF!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content select option:checked{background-color:#E8711A!important;color:#1F1F1F!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content input::placeholder,html :is(body[class*="page_mldpp"]) #wpbody-content textarea::placeholder{color:#B0B0B0!important;opacity:1!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content input:-webkit-autofill,html :is(body[class*="page_mldpp"]) #wpbody-content textarea:-webkit-autofill,html :is(body[class*="page_mldpp"]) #wpbody-content select:-webkit-autofill{-webkit-text-fill-color:#FFFFFF!important;box-shadow:0 0 0 1000px #2D2D2D inset!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content a:focus:not([class*="primary"]):not(.is-active):not(.nav-tab-active):not(.mlkp-ab),html :is(body[class*="page_mldpp"]) #wpbody-content button:focus:not([class*="primary"]):not(.is-active):not(.nav-tab-active):not(.mlkp-ab),html :is(body[class*="page_mldpp"]) #wpbody-content .button:focus:not([class*="primary"]):not(.is-active):not(.nav-tab-active):not(.mlkp-ab){color:#FFFFFF!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content :is(.notice,.update-nag):not([class*="toast"]){background-color:#2D2D2D!important;color:#FFFFFF!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content :is(.notice,.update-nag):not([class*="toast"]) :is(p,strong,li,em,span,h2,h3,a:not(.button)){color:#FFFFFF!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content .button.button-primary,html :is(body[class*="page_mldpp"]) #wpbody-content .button.button-primary:hover,html :is(body[class*="page_mldpp"]) #wpbody-content .button.button-primary:focus,html :is(body[class*="page_mldpp"]) #wpbody-content .button-primary,html :is(body[class*="page_mldpp"]) #wpbody-content .button-primary:hover,html :is(body[class*="page_mldpp"]) #wpbody-content .button-primary:focus{background:#E8711A!important;border-color:#E8711A!important;color:#1F1F1F!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content .mldpp-version{background-color:#1F1F1F!important}
+html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) .mldpp-tab.is-active,html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) .mldpp-tab.is-active:hover,html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) .mldpp-tab.is-active:focus{background-color:#E8711A!important;color:#1F1F1F!important}
