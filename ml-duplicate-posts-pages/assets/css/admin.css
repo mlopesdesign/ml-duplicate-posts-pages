@@ -430,7 +430,7 @@ body.toplevel_page_mldpp-dashboard #wpfooter a { color: #B0B0B0; }
 .wp-core-ui .mldpp-admin-wrap select:disabled,
 .wp-core-ui .mldpp-admin-wrap select option { background-color: #2D2D2D; color: #FFFFFF; }
 .wp-core-ui .mldpp-admin-wrap select option:checked,
-.wp-core-ui .mldpp-admin-wrap select option:hover { background-color: #E8711A; color: #FFFFFF; }
+.wp-core-ui .mldpp-admin-wrap select option:hover { background-color: #E8711A; color:#1F1F1F; }
 .mldpp-admin-wrap input[type="checkbox"] { background: #1F1F1F; border-color: #B0B0B0; }
 .mldpp-admin-wrap input[type="checkbox"]:checked { background: #E8711A; border-color: #E8711A; }
 .mldpp-admin-wrap input[type="checkbox"]:checked::before { filter: brightness(0); }
@@ -470,3 +470,5 @@ html :is(body[class*="page_mldpp"]) #wpbody-content :is(.notice,.update-nag):not
 html :is(body[class*="page_mldpp"]) #wpbody-content .button.button-primary,html :is(body[class*="page_mldpp"]) #wpbody-content .button.button-primary:hover,html :is(body[class*="page_mldpp"]) #wpbody-content .button.button-primary:focus,html :is(body[class*="page_mldpp"]) #wpbody-content .button-primary,html :is(body[class*="page_mldpp"]) #wpbody-content .button-primary:hover,html :is(body[class*="page_mldpp"]) #wpbody-content .button-primary:focus{background:#E8711A!important;border-color:#E8711A!important;color:#1F1F1F!important}
 html :is(body[class*="page_mldpp"]) #wpbody-content .mldpp-version{background-color:#1F1F1F!important}
 html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) .mldpp-tab.is-active,html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) .mldpp-tab.is-active:hover,html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) .mldpp-tab.is-active:focus{background-color:#E8711A!important;color:#1F1F1F!important}
+/* Contraste: ajustes medidos no site de teste */
+html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) a.button.button-secondary.mldpp-force-check:not(.is-active):not(.nav-tab-active):not(.current):not(.button-primary),html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) a.button.button-secondary:not(.is-active):not(.nav-tab-active):not(.current):not(.button-primary),html :is(body[class*="page_mldpp"]) #wpbody-content:not(#ml-x) a.mldpp-tab:not(.is-active):not(.nav-tab-active):not(.current):hover{background-color:#1F1F1F!important}
